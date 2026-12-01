@@ -1,0 +1,20 @@
+{
+ "label": "caenorhabditis_elegans_LOO",
+ "bp": 100286401,
+ "orfs": 1189509,
+ "cav_hits": [
+  {
+   "orf": "IV:+0:3257606",
+   "E": 3.490608941634875e-33,
+   "back": "CAV1"
+  },
+  {
+   "orf": "V:+1:4519814",
+   "E": 2.247717045681806e-07,
+   "back": "CAV2"
+  }
+ ],
+ "cav_best_E": 3.490608941634875e-33,
+ "flot_confirmed": 0,
+ "cav_confirmed": 2
+}
