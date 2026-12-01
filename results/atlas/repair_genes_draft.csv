@@ -1,0 +1,45 @@
+gene_symbol,family,role_in_repair,evidence_status
+ANXA1,annexin,repair cap at lesion with ANXA2/ANXA6,supported by review (PMC4915191)
+ANXA2,annexin,repair cap; vesicle shedding; S100A10 partner,supported by review (PMC4915191; JCB ANO5 paper)
+ANXA4,annexin,induces membrane curvature at wound edge,supported (Boye 2017 Nat Commun)
+ANXA5,annexin,2D arrays at wound edge limiting expansion,supported (Bouter 2011 Nat Commun; BMC Biol 2021 review)
+ANXA6,annexin,constriction force closing wound,supported (Boye 2017 Nat Commun)
+ANXA7,annexin,recruits ESCRT-III via ALG-2/ALIX,supported (Sci Rep 2019 PMC6491720)
+ANXA11,annexin,calcium-dependent annexin; role in repair not checked,TO VERIFY
+DYSF,ferlin,vesicle fusion and sarcolemma resealing,supported (PMC4630197)
+MYOF,ferlin,myoferlin; related to dysferlin; membrane trafficking,supported as family member; repair role TO VERIFY
+OTOF,ferlin,otoferlin; synaptic exocytosis; repair role weak,family member for ortholog mapping only
+FER1L5,ferlin,ferlin family member for ortholog mapping,family member only
+FER1L6,ferlin,ferlin family member for ortholog mapping,family member only
+TRIM72,MG53,forms vesicle lattice with dysferlin to close wound,supported (PMC4630197 Fig 2)
+AHNAK,scaffold,cytoskeletal remodeling; dysferlin partner,supported (PMC4630197 Fig 2)
+S100A10,annexin partner,binds annexin A2 and dysferlin,supported (PMC4630197 Fig 2)
+CAPN1,calpain,regulates dysferlin cleavage,supported for calpain generally (PMC4630197); isoform TO VERIFY
+CAPN2,calpain,regulates dysferlin cleavage,supported for calpain generally (PMC4630197); isoform TO VERIFY
+CAPN3,calpain,muscle calpain; membrane repair link,TO VERIFY
+SMPD1,acid sphingomyelinase,secreted; generates ceramide for invagination at injury site,supported (PMC4630197 Fig 2)
+ANO5,anoctamin,coordinates annexin-mediated resealing,supported (JCB 2020 fig 8)
+BIN1,BAR domain,forms shoulder at repair cap with dysferlin/MG53,supported (PMC4915191)
+EHD1,EHD,participates in repair shoulder,supported for EHD family (PMC4915191); isoform TO VERIFY
+EHD2,EHD,participates in repair shoulder,supported for EHD family (PMC4915191); isoform TO VERIFY
+PDCD6,ALG-2,positions ESCRT-III assembly at wound,supported (Sci Rep 2019 PMC6491720)
+PDCD6IP,ALIX,assembles ESCRT-III at wound,supported (Sci Rep 2019 PMC6491720)
+CHMP1A,ESCRT-III,ESCRT-III subunit; shedding of damaged membrane,ESCRT-III supported generally (PMC6802926); subunit role TO VERIFY
+CHMP1B,ESCRT-III,ESCRT-III subunit,subunit role TO VERIFY
+CHMP2A,ESCRT-III,ESCRT-III subunit,subunit role TO VERIFY
+CHMP2B,ESCRT-III,ESCRT-III subunit,subunit role TO VERIFY
+CHMP3,ESCRT-III,ESCRT-III subunit,subunit role TO VERIFY
+CHMP4A,ESCRT-III,ESCRT-III subunit,subunit role TO VERIFY
+CHMP4B,ESCRT-III,ESCRT-III subunit,subunit role TO VERIFY
+CHMP4C,ESCRT-III,ESCRT-III subunit,subunit role TO VERIFY
+CHMP5,ESCRT-III,ESCRT-III subunit,subunit role TO VERIFY
+CHMP6,ESCRT-III,ESCRT-III subunit,subunit role TO VERIFY
+CHMP7,ESCRT-III,ESCRT-III subunit,subunit role TO VERIFY
+IST1,ESCRT-III,ESCRT-III associated,TO VERIFY
+TSG101,ESCRT-I,ESCRT upstream component; repair role TO VERIFY,TO VERIFY
+VPS4A,ESCRT AAA-ATPase,ESCRT disassembly; repair role TO VERIFY,TO VERIFY
+VPS4B,ESCRT AAA-ATPase,ESCRT disassembly; repair role TO VERIFY,TO VERIFY
+SYT7,synaptotagmin,calcium-dependent vesicle fusion at wound,synaptotagmins supported generally (BMC Biol 2021 review); SYT7 specifically TO VERIFY
+CAV1,caveolin,caveolae membrane reservoir; repair role TO VERIFY,TO VERIFY
+CAV3,caveolin,muscle caveolin; repair role TO VERIFY,TO VERIFY
+LAMP1,lysosome,lysosomal exocytosis marker at wound,TO VERIFY

@@ -1,0 +1,91 @@
+smed_gene,family,stowers_label
+SMED30001515,annexin,SMED30001515 Annexins family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30001515|h1SMcG0015623|1.255E-223
+SMED30014090,annexin,
+SMED30020215,annexin,SMED30020215 Annexins family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30020215|h1SMcG0007255|2.543E-224
+SMED30035226,annexin,SMED30035226 Annexin repeat-containing protein [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30035226|h1SMcG0022301|0
+SMED30000223,ferlin,OTOF otoferlin (1 of 2) [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30000223|h1SMcG0020535|0.000E+00
+SMED30003490,ferlin,SMED30003490 Ferlin family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30003490|h1SMcG0002253|0.000E+00
+SMED30007867,ferlin,OTOF otoferlin (1 of 2) [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30007867|h1SMcG0020531|0.000E+00
+SMED30014504,ferlin,SMED30014504 Ferlin family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30014504|h1SMcG0013873|0.000E+00
+SMED30017663,ferlin,SMED30017663 Ferlin family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30017663|h1SMcG0011753|0.000E+00
+SMED30030659,ferlin,SMED30030659 Ferlin family member [ISO|fam|sim+|pthr+|hog] OMA_pairwise_HUMAN|Orthologs|SMED30030659|HUMAN063215|many:ma
+SMED30000881,caveolin,SMED30000881 Caveolins family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30000881|h1SMcG0011595|3.691E-89
+SMED30001542,caveolin,SMED30001542 Caveolins family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30001542|h1SMcG0011596|2.056E-96
+SMED30021874,caveolin,SMED30021874 Caveolins family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30021874|h1SMcG0015419|1.612E-99
+SMED30022151,caveolin,CAV3-like caveolin 3-like [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30022151|h1SMcG0007790|5.043E-94
+SMED30031305,caveolin,SMED30031305 Caveolins family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30031305|h1SMcG0010155|3.953E-97
+SMED30000767,calpain (classical + others),CAPN5-like calpain 5-like [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30000767|h1SMcG0021468|0.000E+00
+SMED30000946,calpain (classical + others),SMED30000946 Calpains family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30000946|h1SMcG0007392|0.000E+00
+SMED30001186,calpain (classical + others),CAPN15 calpain 15 [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30001186|h1SMcG0003808|0.000E+00
+SMED30004678,calpain (classical + others),CAPN14 calpain 14 [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30004678|h1SMcG0022385|0.000E+00
+SMED30006773,calpain (classical + others),SMED30006773 Calpains family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30006773|h1SMcG0012045|0.000E+00
+SMED30013168,calpain (classical + others),SMED30013168 Calpains family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30013168|h1SMcG0021178|0.000E+00
+SMED30013312,calpain (classical + others),SMED30013312 Calpains family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30013312|h1SMcG0021179|0.000E+00
+SMED30016560,calpain (classical + others),CAPN5-like calpain 5-like [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30016560|h1SMcG0021604|0.000E+00
+SMED30017727,calpain (classical + others),CAPN5-like calpain 5-like [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30017727|h1SMcG0014937|0.000E+00
+SMED30023857,calpain (classical + others),CAPN5-like calpain 5-like [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30023857|h1SMcG0014689|0.000E+00
+SMED30026742,calpain (classical + others),SMED30026742 Calpains family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30026742|h1SMcG0020725|0.000E+00
+SMED30027281,calpain (classical + others),SMED30027281 Peptidase C2 calpain catalytic domain-containing protein [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED3
+SMED30027910,calpain (classical + others),CAPN5 calpain 5 [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30027910|h1SMcG0002492|0.000E+00
+SMED30028122,calpain (classical + others),CAPN7 calpain 7 [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30028122|h1SMcG0002436|0.000E+00
+SMED30034337,calpain (classical + others),SMED30034337 Peptidase C2 calpain catalytic domain-containing protein [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED3
+SMED30000819,acid sphingomyelinase (+ like),SMED30000819 Sphingomyelin phosphodiesterase family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30000819|h1S
+SMED30002811,acid sphingomyelinase (+ like),SMED30002811 Sphingomyelin phosphodiesterase family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30002811|h1S
+SMED30010023,acid sphingomyelinase (+ like),SMED30010023 Sphingomyelin phosphodiesterase family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30010023|h1S
+SMED30011154,acid sphingomyelinase (+ like),
+SMED30015956,acid sphingomyelinase (+ like),
+SMED30020584,acid sphingomyelinase (+ like),SMED30020584 Sphingomyelin phosphodiesterase family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30020584|h1S
+SMED30031509,acid sphingomyelinase (+ like),SMED30031509 Sphingomyelin phosphodiesterase family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30031509|h1S
+SMED30002957,anoctamin,SMED30002957 Anoctamins family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30002957|h1SMcG0006653|0.000E+00
+SMED30004957,anoctamin,SMED30004957 Anoctamins family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30004957|h1SMcG0006651|0.000E+00
+SMED30006906,anoctamin,ANO7-like anoctamin 7-like [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30006906|h1SMcG0017356|0.000E+00
+SMED30008511,anoctamin,ANO7 anoctamin 7 (1 of 2) [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30008511|h1SMcG0015379|0.000E+00
+SMED30012337,anoctamin,SMED30012337 Anoctamin transmembrane domain-containing protein [ISM|ipr|sim~] InterPro|Domains|SMED30012337|IPR049452|5.
+SMED30016964,anoctamin,SMED30016964 Anoctamins family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30016964|h1SMcG0006650|0.000E+00
+SMED30020653,anoctamin,
+SMED30025382,anoctamin,ANO7 anoctamin 7 (1 of 2) [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30025382|h1SMcG0014195|0.000E+00
+SMED30035175,anoctamin,SMED30035175 Anoctamin family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30035175|h1SMcG0000264|0.000E+00
+SMED30000412,synaptotagmin,SMED30000412 Synaptotagmin family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30000412|h1SMcG0003212|6.470E-
+SMED30005513,synaptotagmin,SYT12 synaptotagmin 12 [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30005513|h1SMcG0014496|7.981E-298
+SMED30005723,synaptotagmin,SMED30005723 Synaptotagmins family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30005723|h1SMcG0010760|2.771E
+SMED30007426,synaptotagmin,SMED30007426 Synaptotagmin family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30007426|h1SMcG0017657|2.674E-
+SMED30008301,synaptotagmin,SMED30008301 C2 domain-containing protein [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30008301|h1SMcG0005676|6.458E
+SMED30008541,synaptotagmin,SMED30008541 C2 domain-containing protein [ISM|ipr|sim~] InterPro|Domains|SMED30008541|IPR000008|1.3E-9
+SMED30018598,synaptotagmin,SYT8 synaptotagmin 8 [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30018598|h1SMcG0001693|3.732E-230
+SMED30019471,synaptotagmin,SMED30019471 Synaptotagmins family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30019471|h1SMcG0006879|5.345E
+SMED30020209,synaptotagmin,SMED30020209 Synaptotagmins family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30020209|h1SMcG0015298|1.344E
+SMED30022362,synaptotagmin,SMED30022362 Synaptotagmin family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30022362|h1SMcG0015048|1.452E-
+SMED30022907,synaptotagmin,SMED30022907 Synaptotagmins family member [ISO|fam|sim+|pthr+|tree+|hog] OMA_pairwise_HUMAN|Orthologs|SMED30022907|HUMAN
+SMED30023965,synaptotagmin,SMED30023965 Synaptotagmin family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30023965|h1SMcG0011520|2.834E-
+SMED30034448,synaptotagmin,SMED30034448 Synaptotagmin family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30034448|h1SMcG0008269|9.540E-
+SMED30011830,EHD,SMED30011830 EH domain family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30011830|h1SMcG0014196|2.039E-297
+SMED30023773,EHD,SMED30023773 EH domain family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30023773|h1SMcG0006317|0.000E+00
+SMED30033179,EHD,SMED30033179 EH domain family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30033179|h1SMcG0019059|0.000E+00
+SMED30002863,ESCRT-III (CHMP/IST1),CHMP5 charged multivesicular body protein 5 (1 of 2) [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30002863|h1SMcG001
+SMED30006358,ESCRT-III (CHMP/IST1),CHMP6 charged multivesicular body protein 6 [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30006358|h1SMcG0003314|1.64
+SMED30006967,ESCRT-III (CHMP/IST1),CHMP7 charged multivesicular body protein 7 [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30006967|h1SMcG0020599|2.95
+SMED30010007,ESCRT-III (CHMP/IST1),CHMP2A-like charged multivesicular body protein 2A-like [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30010007|h1SMcG
+SMED30011279,ESCRT-III (CHMP/IST1),
+SMED30012476,ESCRT-III (CHMP/IST1),CHMP5 charged multivesicular body protein 5 (1 of 2) [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30012476|h1SMcG001
+SMED30014670,ESCRT-III (CHMP/IST1),CHMP2A charged multivesicular body protein 2A [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30014670|h1SMcG0022013|4.
+SMED30018460,ESCRT-III (CHMP/IST1),CHMP2B charged multivesicular body protein 2B [ISO|1to1|sim+|pthr+|hog] OMA_pairwise_HUMAN|Orthologs|SMED30018460|HUMAN0
+SMED30022189,ESCRT-III (CHMP/IST1),SMED30022189 Vacuolar-sorting protein SNF7-like family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30022189|
+SMED30027016,ESCRT-III (CHMP/IST1),CHMP5 charged multivesicular body protein 5 [ISO|mto1|sim+|pthr+|hog] OMA_pairwise_HUMAN|Orthologs|SMED30027016|HUMAN096
+SMED30028398,ESCRT-III (CHMP/IST1),IST1 IST1 factor associated with ESCRT-III (1 of 2) [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30028398|h1SMcG0016
+SMED30030501,ESCRT-III (CHMP/IST1),CHMP3 charged multivesicular body protein 3 [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30030501|h1SMcG0022405|2.63
+SMED30031427,ESCRT-III (CHMP/IST1),CHMP1A charged multivesicular body protein 1A [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30031427|h1SMcG0002809|3.
+SMED30032593,ESCRT-III (CHMP/IST1),CHMP1B charged multivesicular body protein 1B [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30032593|h1SMcG0013844|1.
+SMED30034812,ESCRT-III (CHMP/IST1),SMED30034812 Vacuolar-sorting protein SNF7-like family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30034812|
+SMED30001710,VPS4,SMED30001710 ESCRT-IV family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30001710|h1SMcG0014813|6.735E-267
+SMED30008518,VPS4,SMED30008518 ESCRT-IV family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30008518|h1SMcG0014686|1.202E-290
+SMED30016839,ALG-2 (PDCD6),PDCD6 programmed cell death 6 (1 of 2) [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30016839|h1SMcG0013958|3.799E-12
+SMED30017254,ALG-2 (PDCD6),PDCD6 programmed cell death 6 (1 of 2) [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30017254|h1SMcG0020907|5.058E-11
+SMED30020552,ALG-2 (PDCD6),PDCD6-like programmed cell death 6-like [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30020552|h1SMcG0011096|1.879E-1
+SMED30024174,ALIX (PDCD6IP),PDCD6IP programmed cell death 6 interacting protein [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30024174|h1SMcG0001
+SMED30014474,TSG101,TSG101 tumor susceptibility 101 [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30014474|h1SMcG0000666|5.745E-223
+SMED30024419,TSG101,TSG101-like tumor susceptibility 101-like [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30024419|h1SMcG0018198|2.223E
+SMED30000771,AHNAK,
+SMED30001359,AHNAK,
+SMED30018477,BIN1/amphiphysin,BIN1 bridging integrator 1 [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30018477|h1SMcG0015212|0.000E+00
+SMED30006653,LAMP,SMED30006653 Lysosome-associated membrane glycoprotein family member [SRC|rbh|smed] MMseqs2_RBH_Smed|Same_species|SMED30
+SMED30018188,LAMP,SMED30018188 Lysosome-associated membrane glycoprotein 2-like transmembrane domain-containing protein [SRC|rbh|smed] MMs
