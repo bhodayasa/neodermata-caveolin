@@ -1,0 +1,67 @@
+group,taxon,Proteome,Genome scan,Transcriptome,Flotillin (control)
+"Non-flatworm
+outgroups",Homo sapiens,3.0,,,2
+"Non-flatworm
+outgroups",Crassostrea gigas,38.0,,,7
+"Non-flatworm
+outgroups",Capitella teleta,5.0,,,2
+"Non-flatworm
+outgroups",Caenorhabditis elegans,3.0,2.0,,0
+"Non-flatworm
+outgroups",Drosophila melanogaster,0.0,,,9
+"Non-flatworm
+outgroups",Lepidodermella squamata (Gastrotricha),,,7.0,0
+"Non-flatworm
+outgroups",Lepadella patella (Rotifera),,,2.0,0
+"Non-flatworm
+outgroups",Austrognathia sp. (Gnathostomulida),,,6.0,5
+"Free-living
+flatworms",Stenostomum leucops (Catenulida),,,10.0,5
+"Free-living
+flatworms",Macrostomum lignano,46.0,61.0,,45
+"Free-living
+flatworms",Macrostomum cf. ruebushi,,,21.0,10
+"Free-living
+flatworms",Microstomum lineare,,,34.0,8
+"Free-living
+flatworms",Stylochus ellipticus (Polycladida),,,19.0,2
+"Free-living
+flatworms",Prorhynchus alpinus,,,12.0,11
+"Free-living
+flatworms",Geocentrophora applanata,,,12.0,11
+"Free-living
+flatworms",Gnosonesimida sp.,,,10.0,9
+"Free-living
+flatworms",Rhynchomesostoma rostratum,,,9.0,15
+"Free-living
+flatworms",Microdalyellia sp.,,,7.0,14
+"Free-living
+flatworms",Monocelis fusca,,,20.0,15
+"Free-living
+flatworms",Bothriomolus balticus,,,9.0,3
+"Free-living
+flatworms",Prosogynopora riseri,,,7.0,5
+"Free-living
+flatworms",Schmidtea mediterranea,7.0,7.0,,20
+"Free-living
+flatworms",Dendrocoelum lacteum,,,8.0,29
+"Free-living
+flatworms",Bdelloura candida,,,3.0,19
+"Free-living
+flatworms",Bothrioplana semperi (sister of Neodermata),,,5.0,3
+"Non-neodermatan
+parasite",Kronborgia cf. amphipodicola (Fecampiida),,,1.0,19
+Monogenea,Gyrodactylus salaris,0.0,0.0,,4
+Monogenea,Protopolystoma xenopodis,0.0,0.0,,7
+Cestoda,Echinococcus multilocularis,0.0,0.0,,4
+Cestoda,Hymenolepis microstoma,0.0,0.0,,7
+Cestoda,Taenia solium,0.0,0.0,,5
+Cestoda,Mesocestoides corti,0.0,0.0,,7
+Cestoda,Schistocephalus solidus,0.0,0.0,,10
+Trematoda,Schistosoma mansoni,0.0,0.0,,7
+Trematoda,Schistosoma japonicum,0.0,0.0,,7
+Trematoda,Fasciola hepatica,0.0,0.0,,9
+Trematoda,Clonorchis sinensis,0.0,0.0,,6
+Trematoda,Opisthorchis viverrini,0.0,0.0,,6
+Trematoda,Paragonimus westermani,0.0,0.0,,6
+Trematoda,Fascioloides magna,,,0.0,4

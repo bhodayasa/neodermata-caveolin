@@ -1,0 +1,11 @@
+tissue,cells,pos,mean_cp10k,pct
+Epidermis,11891,618.0,0.3296,5.1972
+Non-differentiated,7970,39.0,0.0521,0.4893
+Parenchymal,11938,82.0,0.0463,0.6869
+Pharynx,605,4.0,0.0334,0.6612
+Intestine,5775,39.0,0.0317,0.6753
+Neural,24654,154.0,0.0286,0.6246
+Protonephridia,5299,38.0,0.0269,0.7171
+Muscle,10979,90.0,0.0252,0.8197
+Cathepsin,6997,48.0,0.0229,0.686
+Stem Cells,11325,45.0,0.0166,0.3974
