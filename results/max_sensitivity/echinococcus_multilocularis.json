@@ -1,0 +1,88 @@
+{
+ "label": "echinococcus_multilocularis",
+ "bp": 114963242,
+ "orfs": 2244044,
+ "hmm_length": 295,
+ "top": [
+  {
+   "orf": "pathogen_EmW_scaffold_05:-2:1855353",
+   "score": 16.3,
+   "E_chunk": 0.26069759961895056,
+   "hmm_coverage": 35,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "pathogen_EmW_scaffold_11:+2:12607",
+   "score": 14.0,
+   "E_chunk": 1.3103392843357364,
+   "hmm_coverage": 33,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "pathogen_EMU_contig_0858:-2:3503",
+   "score": 14.0,
+   "E_chunk": 1.3103392843357364,
+   "hmm_coverage": 33,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "pathogen_EmW_scaffold_06:-1:2013530",
+   "score": 14.0,
+   "E_chunk": 1.3414575069515065,
+   "hmm_coverage": 34,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "pathogen_EmW_scaffold_01:+0:3950805",
+   "score": 13.8,
+   "E_chunk": 3.0198432970510494,
+   "hmm_coverage": 24,
+   "best_human": "PLSCR1",
+   "best_human_E": 0.02678337179281126
+  },
+  {
+   "orf": "pathogen_EmW_scaffold_07:-1:2353761",
+   "score": 13.8,
+   "E_chunk": 1.581491030809661,
+   "hmm_coverage": 28,
+   "best_human": "ZNF530",
+   "best_human_E": 0.3801897285324454
+  },
+  {
+   "orf": "pathogen_EmW_scaffold_01:-1:401427",
+   "score": 13.0,
+   "E_chunk": 5.24453979304453,
+   "hmm_coverage": 35,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "pathogen_EmW_scaffold_08:+1:1511778",
+   "score": 12.8,
+   "E_chunk": 3.0073834784719127,
+   "hmm_coverage": 24,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "pathogen_EmW_scaffold_01:+1:1950661",
+   "score": 12.8,
+   "E_chunk": 6.159922883442599,
+   "hmm_coverage": 50,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "pathogen_EmW_scaffold_09:+2:432174",
+   "score": 12.7,
+   "E_chunk": 3.292336685474811,
+   "hmm_coverage": 33,
+   "best_human": null,
+   "best_human_E": null
+  }
+ ]
+}

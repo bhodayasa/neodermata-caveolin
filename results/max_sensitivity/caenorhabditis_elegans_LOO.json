@@ -1,0 +1,88 @@
+{
+ "label": "caenorhabditis_elegans_LOO",
+ "bp": 100286401,
+ "orfs": 1957423,
+ "hmm_length": 222,
+ "top": [
+  {
+   "orf": "IV:+0:3257606",
+   "score": 121.3,
+   "E_chunk": 4.40174341888318e-33,
+   "hmm_coverage": 128,
+   "best_human": "CAV1",
+   "best_human_E": 1.7303586276063157e-25
+  },
+  {
+   "orf": "V:+1:4519814",
+   "score": 36.9,
+   "E_chunk": 2.8344262788450606e-07,
+   "hmm_coverage": 41,
+   "best_human": "CAV2",
+   "best_human_E": 1.1310301679437821e-05
+  },
+  {
+   "orf": "V:+1:4519769",
+   "score": 25.2,
+   "E_chunk": 0.0010590941278521109,
+   "hmm_coverage": 28,
+   "best_human": "CSMD2",
+   "best_human_E": 2.6585841695331394
+  },
+  {
+   "orf": "IV:+2:3247453",
+   "score": 15.7,
+   "E_chunk": 0.8390312144837886,
+   "hmm_coverage": 25,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "III:+2:3142499",
+   "score": 13.5,
+   "E_chunk": 4.0671230210586655,
+   "hmm_coverage": 39,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "V:-0:1725851",
+   "score": 13.1,
+   "E_chunk": 5.520798889976415,
+   "hmm_coverage": 36,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "V:+1:5248299",
+   "score": 13.1,
+   "E_chunk": 5.520798889976415,
+   "hmm_coverage": 36,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "III:-1:4554331",
+   "score": 12.9,
+   "E_chunk": 6.197643294295414,
+   "hmm_coverage": 48,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "V:+2:5781847",
+   "score": 12.8,
+   "E_chunk": 6.782644248844066,
+   "hmm_coverage": 17,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "II:-0:4475541",
+   "score": 12.7,
+   "E_chunk": 6.952750941816602,
+   "hmm_coverage": 39,
+   "best_human": "ARSL",
+   "best_human_E": 0.2650924118020336
+  }
+ ]
+}

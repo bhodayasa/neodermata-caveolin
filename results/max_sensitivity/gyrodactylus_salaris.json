@@ -1,0 +1,88 @@
+{
+ "label": "gyrodactylus_salaris",
+ "bp": 67380660,
+ "orfs": 1098063,
+ "hmm_length": 295,
+ "top": [
+  {
+   "orf": "scf7180006952246:+0:657",
+   "score": 14.6,
+   "E_chunk": 1.286126805770513,
+   "hmm_coverage": 37,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "scf7180006950832:-2:1284",
+   "score": 12.8,
+   "E_chunk": 4.580587060685077,
+   "hmm_coverage": 23,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "scf7180006953459:+2:17548",
+   "score": 12.5,
+   "E_chunk": 5.588967688495538,
+   "hmm_coverage": 26,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "scf7180006947736:+1:122",
+   "score": 11.6,
+   "E_chunk": 10.483465778372903,
+   "hmm_coverage": 47,
+   "best_human": "COX6B2",
+   "best_human_E": 0.033353817676315546
+  },
+  {
+   "orf": "scf7180006953277:+1:9340",
+   "score": 11.1,
+   "E_chunk": 14.605626131781449,
+   "hmm_coverage": 28,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "scf7180006948134:+0:6261",
+   "score": 11.1,
+   "E_chunk": 14.965522150342064,
+   "hmm_coverage": 33,
+   "best_human": "TFPI2",
+   "best_human_E": 0.05679040121507726
+  },
+  {
+   "orf": "scf7180006948600:-2:2190",
+   "score": 10.9,
+   "E_chunk": 17.41236447880579,
+   "hmm_coverage": 42,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "scf7180006946807:+1:11466",
+   "score": 10.9,
+   "E_chunk": 17.546464405277426,
+   "hmm_coverage": 37,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "scf7180006948155:+2:9992",
+   "score": 10.8,
+   "E_chunk": 17.97942671057093,
+   "hmm_coverage": 39,
+   "best_human": "SLC15A2",
+   "best_human_E": 1.10623912327651
+  },
+  {
+   "orf": "scf7180006951837:-2:7025",
+   "score": 10.7,
+   "E_chunk": 20.361756491904686,
+   "hmm_coverage": 22,
+   "best_human": null,
+   "best_human_E": null
+  }
+ ]
+}

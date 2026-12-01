@@ -1,0 +1,88 @@
+{
+ "label": "schistosoma_mansoni",
+ "bp": 391422299,
+ "orfs": 6455117,
+ "hmm_length": 295,
+ "top": [
+  {
+   "orf": "SM_V10_1:+0:13474340",
+   "score": 17.8,
+   "E_chunk": 0.1921321592677932,
+   "hmm_coverage": 23,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "SM_V10_Z:+1:1476516",
+   "score": 16.4,
+   "E_chunk": 0.48714388754158294,
+   "hmm_coverage": 34,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "SM_V10_4:+0:12261963",
+   "score": 14.9,
+   "E_chunk": 1.4567838908081696,
+   "hmm_coverage": 26,
+   "best_human": "ABCG4",
+   "best_human_E": 1.824554646473419
+  },
+  {
+   "orf": "SM_V10_3:-2:14861508",
+   "score": 14.4,
+   "E_chunk": 1.9684254426332488,
+   "hmm_coverage": 23,
+   "best_human": "ZNF211",
+   "best_human_E": 0.789933419805907
+  },
+  {
+   "orf": "SM_V10_6:+1:3591160",
+   "score": 14.4,
+   "E_chunk": 1.9914850772005752,
+   "hmm_coverage": 23,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "SM_V10_6:-2:3345645",
+   "score": 14.4,
+   "E_chunk": 1.99621451156752,
+   "hmm_coverage": 24,
+   "best_human": "CAV1",
+   "best_human_E": 0.072123990464648
+  },
+  {
+   "orf": "SM_V10_2:-0:9093559",
+   "score": 14.4,
+   "E_chunk": 2.0589025326838324,
+   "hmm_coverage": 47,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "SM_V10_Z:+1:11079227",
+   "score": 14.4,
+   "E_chunk": 2.0675601985187977,
+   "hmm_coverage": 26,
+   "best_human": "OR2C1",
+   "best_human_E": 0.012735071940939747
+  },
+  {
+   "orf": "SM_V10_3:+1:11428125",
+   "score": 14.4,
+   "E_chunk": 2.0838973163608667,
+   "hmm_coverage": 50,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "SM_V10_3:-2:5065398",
+   "score": 14.3,
+   "E_chunk": 2.177868922720146,
+   "hmm_coverage": 49,
+   "best_human": null,
+   "best_human_E": null
+  }
+ ]
+}

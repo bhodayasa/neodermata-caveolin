@@ -1,0 +1,88 @@
+{
+ "label": "drosophila_melanogaster_NEG",
+ "bp": 143726002,
+ "orfs": 2867775,
+ "hmm_length": 295,
+ "top": [
+  {
+   "orf": "NT_033777.3:+2:1877292",
+   "score": 16.3,
+   "E_chunk": 0.48428079619600467,
+   "hmm_coverage": 26,
+   "best_human": "ZNF676",
+   "best_human_E": 0.9524227876256586
+  },
+  {
+   "orf": "NC_004354.4:+0:6896992",
+   "score": 15.2,
+   "E_chunk": 1.1394472503339839,
+   "hmm_coverage": 24,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "NT_033778.4:+2:8267461",
+   "score": 14.5,
+   "E_chunk": 1.8877871599095815,
+   "hmm_coverage": 34,
+   "best_human": "MAST4",
+   "best_human_E": 0.047716787312025145
+  },
+  {
+   "orf": "NT_033779.5:+1:3713380",
+   "score": 14.3,
+   "E_chunk": 2.130226101414595,
+   "hmm_coverage": 57,
+   "best_human": "FBXO31",
+   "best_human_E": 0.06258952762681377
+  },
+  {
+   "orf": "NC_004354.4:-1:7691979",
+   "score": 14.1,
+   "E_chunk": 2.452764371635988,
+   "hmm_coverage": 32,
+   "best_human": "FN1",
+   "best_human_E": 0.0012302817136244646
+  },
+  {
+   "orf": "NT_033777.3:+1:2660113",
+   "score": 14.0,
+   "E_chunk": 2.388921206191708,
+   "hmm_coverage": 48,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "NT_033777.3:+2:5814158",
+   "score": 14.0,
+   "E_chunk": 2.491395751114799,
+   "hmm_coverage": 31,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "NT_037436.4:-2:8261121",
+   "score": 13.9,
+   "E_chunk": 2.588987541435602,
+   "hmm_coverage": 46,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "NT_033777.3:+0:4499881",
+   "score": 13.4,
+   "E_chunk": 3.6342683582156914,
+   "hmm_coverage": 50,
+   "best_human": null,
+   "best_human_E": null
+  },
+  {
+   "orf": "NT_037436.4:-2:2733544",
+   "score": 13.4,
+   "E_chunk": 3.64731001542251,
+   "hmm_coverage": 18,
+   "best_human": "ZNF639",
+   "best_human_E": 0.5996320734464163
+  }
+ ]
+}
