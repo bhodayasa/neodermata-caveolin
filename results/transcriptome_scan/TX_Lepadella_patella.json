@@ -1,0 +1,20 @@
+{
+ "label": "TX_Lepadella_patella",
+ "bp": 1846131,
+ "orfs": 23356,
+ "cav_hits": [
+  {
+   "orf": "comp19570_c0_seq1:-1:0",
+   "E": 1.1629652121841394e-36,
+   "back": "CAV1"
+  },
+  {
+   "orf": "comp14031_c0_seq1:-2:0",
+   "E": 8.029231598743509e-36,
+   "back": "CAV1"
+  }
+ ],
+ "cav_best_E": 1.1629652121841394e-36,
+ "flot_confirmed": 0,
+ "cav_confirmed": 2
+}

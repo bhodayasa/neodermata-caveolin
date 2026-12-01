@@ -1,0 +1,15 @@
+{
+ "label": "TX_Kronborgia_cf_amphipodicola",
+ "bp": 51328359,
+ "orfs": 462090,
+ "cav_hits": [
+  {
+   "orf": "comp705023_c0_seq1:-0:0",
+   "E": 5.408168630290017e-45,
+   "back": "CAV1"
+  }
+ ],
+ "cav_best_E": 5.408168630290017e-45,
+ "flot_confirmed": 19,
+ "cav_confirmed": 1
+}

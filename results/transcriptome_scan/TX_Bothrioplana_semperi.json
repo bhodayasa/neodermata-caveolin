@@ -1,0 +1,35 @@
+{
+ "label": "TX_Bothrioplana_semperi",
+ "bp": 56081914,
+ "orfs": 733904,
+ "cav_hits": [
+  {
+   "orf": "comp134415_c0_seq1:-2:0",
+   "E": 1.4030009110038523e-61,
+   "back": "CAV3"
+  },
+  {
+   "orf": "comp130869_c0_seq1:+2:25",
+   "E": 2.9406731895904172e-61,
+   "back": "CAV3"
+  },
+  {
+   "orf": "comp135224_c0_seq2:+0:15",
+   "E": 1.1895890459352016e-55,
+   "back": "CAV1"
+  },
+  {
+   "orf": "comp135224_c0_seq1:+0:15",
+   "E": 3.769740599034282e-54,
+   "back": "CAV3"
+  },
+  {
+   "orf": "comp217477_c0_seq1:-0:0",
+   "E": 2.4070283842888374e-19,
+   "back": "CAV3"
+  }
+ ],
+ "cav_best_E": 1.4030009110038523e-61,
+ "flot_confirmed": 3,
+ "cav_confirmed": 5
+}
