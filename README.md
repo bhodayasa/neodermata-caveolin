@@ -1,13 +1,13 @@
 # neodermata-caveolin
 
-Code and results for: **Caveolin was lost at the origin of parasitic flatworms (Neodermata)**.
+Code and results for: **Loss of caveolin in parasitic flatworms (Neodermata)**.
 Author: Yash Bhoda. Status: preprint in preparation.
 
 ## Main finding
 
 Caveolin genes are present in every free-living flatworm tested, including *Bothrioplana semperi*
 (the closest free-living relative of the parasitic flatworms) and the early-branching *Stenostomum*,
-but absent from all parasitic flatworms (Neodermata) tested, at both the predicted-protein and
+but not detected in any parasitic flatworm (Neodermata) tested, at both the predicted-protein and
 whole-genome level. Flotillin and other conserved membrane genes are present in every parasite,
 so the absence is not an artifact of incomplete data.
 
@@ -15,7 +15,7 @@ so the absence is not an artifact of incomplete data.
 
 | Path | Contents |
 | --- | --- |
-| `scripts/01-06` | Planarian single-cell atlas analysis (GSE146685) and the pre-specified wound-induction test (negative result) |
+| `scripts/01-06` | Planarian single-cell atlas analysis (GSE146685) and the original wound-induction hypothesis test (not preregistered) (negative result) |
 | `scripts/07_caveolin_survey.py` | jackhmmer + reverse-check caveolin survey across 20 proteomes, with completeness controls |
 | `scripts/08_genome_scan.py` | First-pass six-frame genome scan (phmmer queries) |
 | `scripts/10_caveolin_hmm_tree.py` | Caveolin alignment (FAMSA), profile HMM, profile search, NJ tree |
