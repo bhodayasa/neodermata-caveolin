@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "neodermata-caveolin: code and data for the loss of caveolin in parasitic flatworms"
+authors:
+  - family-names: Bhoda
+    given-names: Yash
+    orcid: "https://orcid.org/0009-0009-5461-1791"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/bhodayasa/neodermata-caveolin"
+keywords:
+  - caveolin
+  - Platyhelminthes
+  - Neodermata
+  - gene loss
+  - comparative genomics
+  - Schmidtea mediterranea
