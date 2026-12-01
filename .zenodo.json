@@ -1,0 +1,19 @@
+{
+  "title": "neodermata-caveolin: code and data for the loss of caveolin in parasitic flatworms",
+  "upload_type": "software",
+  "description": "Scripts, profile HMM, alignment, per-species search results and figures supporting the finding that caveolin genes were not detected in any parasitic flatworm (Neodermata) tested but are present in free-living flatworms, including Bothrioplana semperi. All inputs are public (WormBase ParaSite WBPS19, UniProt, SIMRbase, Dryad doi:10.5061/dryad.622q4, GEO GSE146685).",
+  "creators": [
+    {
+      "name": "Bhoda, Yash",
+      "orcid": "0009-0009-5461-1791"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "caveolin",
+    "Platyhelminthes",
+    "Neodermata",
+    "gene loss",
+    "comparative genomics"
+  ]
+}
